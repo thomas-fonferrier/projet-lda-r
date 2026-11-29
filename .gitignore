@@ -9,3 +9,14 @@ PredLDA_*.zip
 # Fichiers internes / sujet (hors livraison)
 M2 SISE 2026 2027 - Equipes Projet R.xlsx
 Sujet Projet SISE - Prog R - 2026 2027.pdf
+
+# Rapport d'intégration (local only)
+PredLDA/report/rapport_integration.tex
+PredLDA/report/rapport_integration.pdf
+PredLDA/report/rapport_integration.aux
+PredLDA/report/rapport_integration.log
+PredLDA/report/rapport_integration.out
+PredLDA/report/rapport_integration.toc
+PredLDA/report/rapport_integration.fls
+PredLDA/report/rapport_integration.fdb_latexmk
+PredLDA/report/rapport_integration.synctex.gz
